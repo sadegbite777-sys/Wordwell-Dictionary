@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Wordwell — Dictionary, Word Games & English Learning</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/wordwell.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/wordwell-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+    <script src="Script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" data-open-panel="home" aria-label="Wordwell home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>wordwell<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="top-nav" role="tablist" aria-label="Main app sections">
+        <button class="nav-link active" id="tab-home" type="button" role="tab" aria-selected="true" aria-controls="panel-home" data-main-tab="home">Home</button>
+        <button class="nav-link" id="tab-dictionary" type="button" role="tab" aria-selected="false" aria-controls="panel-dictionary" data-main-tab="dictionary" tabindex="-1">Dictionary</button>
+        <button class="nav-link" id="tab-games" type="button" role="tab" aria-selected="false" aria-controls="panel-games" data-main-tab="games" tabindex="-1">Games</button>
+        <button class="nav-link" id="tab-settings" type="button" role="tab" aria-selected="false" aria-controls="panel-settings" data-main-tab="settings" tabindex="-1">Settings</button>
+        <button class="nav-link" id="tab-about" type="button" role="tab" aria-selected="false" aria-controls="panel-about" data-main-tab="about" tabindex="-1">About</button>
+      </nav>
+      <button class="top-cta install-button" id="install-app" type="button"><span aria-hidden="true">↓</span> Install app</button>
+    </header>
+
+    <main>
+      <section class="app-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+      <section class="home-hero" id="home">
+        <div class="home-hero-content">
+          <div class="home-kicker"><span class="live-dot"></span> A BRIGHTER WAY TO BUILD YOUR ENGLISH</div>
+          <h1>Words open doors.<br><span>Let’s find yours.</span></h1>
+          <p>Look up a word, hear how it sounds, and grow your vocabulary one playful step at a time.</p>
+          <div class="home-actions">
+            <a class="home-primary" href="#dictionary" data-open-panel="dictionary">Explore the dictionary <span aria-hidden="true">→</span></a>
+            <a class="home-secondary" href="#games" data-open-panel="games"><span aria-hidden="true">▶</span> Browse word games</a>
+          </div>
+          <div class="home-trust"><span aria-hidden="true">✦</span> Learn at your own pace · Play when you’re ready</div>
+        </div>
+        <div class="home-art" aria-hidden="true">
+          <div class="home-art-orbit"></div>
+          <div class="home-note note-one"><span>curiosity</span><b>✦</b></div>
+          <div class="home-note note-two"><span>confidence</span><b>↗</b></div>
+          <div class="home-book"><span class="home-book-mark">Aa</span><i></i><i></i><i></i><span class="book-leaf">✳</span></div>
+          <span class="home-spark spark-left">✳</span>
+          <span class="home-spark spark-right">✦</span>
+        </div>
+        <a class="scroll-cue" href="#game-library"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="library-section" id="game-library">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR LEARNING PLAYLIST</div>
+            <h2>Choose your next <span>challenge.</span></h2>
+          </div>
+          <p>Pick a game that fits your mood.<br>Every round is a small win.</p>
+        </div>
+        <div class="game-directory">
+          <table class="game-table">
+            <thead>
+              <tr><th scope="col">GAME</th><th scope="col">WHAT YOU’LL PRACTICE</th><th scope="col">QUESTIONS</th><th scope="col"><span class="sr-only">Action</span></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Game"><span class="directory-game"><span class="directory-icon true-icon">✓?</span><strong>True or false</strong></span></td>
+                <td data-label="Practice">Check word meanings and sharpen your understanding.</td>
+                <td data-label="Questions"><span class="question-count">15 <small>questions</small></span></td>
+                <td data-label="Start"><button class="launch-game" type="button" data-open-game="true-false">Play <span aria-hidden="true">→</span></button></td>
+              </tr>
+              <tr>
+                <td data-label="Game"><span class="directory-game"><span class="directory-icon shape-tab-icon">◇</span><strong>Shape ID</strong></span></td>
+                <td data-label="Practice">Look closely and match diagrams to their names.</td>
+                <td data-label="Questions"><span class="question-count">12 <small>questions</small></span></td>
+                <td data-label="Start"><button class="launch-game" type="button" data-open-game="shapes">Play <span aria-hidden="true">→</span></button></td>
+              </tr>
+              <tr>
+                <td data-label="Game"><span class="directory-game"><span class="directory-icon parts-tab-icon">Aa</span><strong>Word types</strong></span></td>
+                <td data-label="Practice">Recognize nouns, pronouns, verbs, and more.</td>
+                <td data-label="Questions"><span class="question-count">10 <small>questions</small></span></td>
+                <td data-label="Start"><button class="launch-game" type="button" data-open-game="parts">Play <span aria-hidden="true">→</span></button></td>
+              </tr>
+              <tr>
+                <td data-label="Game"><span class="directory-game"><span class="directory-icon synonym-tab-icon">↔</span><strong>Synonyms</strong></span></td>
+                <td data-label="Practice">Discover words with similar meanings.</td>
+                <td data-label="Questions"><span class="question-count">20 <small>questions</small></span></td>
+                <td data-label="Start"><button class="launch-game" type="button" data-open-game="synonyms">Play <span aria-hidden="true">→</span></button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="feature-strip">
+          <div><span class="feature-symbol">Aa</span><span><strong>Meaningful learning</strong><small>Definitions, examples &amp; word types</small></span></div>
+          <div><span class="feature-symbol audio-symbol">♫</span><span><strong>Hear every word</strong><small>Listen to clear pronunciations</small></span></div>
+          <div><span class="feature-symbol game-symbol">✦</span><span><strong>Play at your pace</strong><small>Short, friendly learning rounds</small></span></div>
+        </div>
+      </section>
+
+      </section>
+
+      <section class="app-panel hidden" id="panel-dictionary" role="tabpanel" aria-labelledby="tab-dictionary" hidden>
+      <section class="hero" id="dictionary">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR EVERYDAY WORD COMPANION</div>
+          <h2>Find the words.<br><span>Feel the meaning.</span></h2>
+          <p>Clear definitions, the right pronunciation, and all the details that make a word stick.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="art-spark spark-one">✳</span>
+          <span class="art-spark spark-two">✦</span>
+          <div class="book-shape book-back"></div>
+          <div class="book-shape book-front"><span>Aa</span><i></i><i></i><i></i></div>
+          <div class="art-orbit"></div>
+        </div>
+      </section>
+
+      <section class="search-wrap" aria-label="Look up a word">
+        <form class="search-form" id="search-form" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <label class="sr-only" for="word-input">Enter a word</label>
+          <input id="word-input" name="word" type="search" placeholder="Try a word, like “serendipity”" autocomplete="off" required>
+          <button type="submit" class="search-button">Look it up <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="search-hint"><span class="hint-dot"></span> Definitions, examples &amp; more — all in one place</div>
+      </section>
+
+      <section class="dictionary-content" id="dictionary-content" aria-live="polite">
+        <div class="welcome-card" id="welcome-card">
+          <div class="welcome-icon" aria-hidden="true">Aa</div>
+          <div>
+            <h2>One word can open up a world.</h2>
+            <p>Search for any English word to explore its meaning, word type, pronunciation, synonyms, and antonyms.</p>
+          </div>
+          <div class="welcome-decoration" aria-hidden="true">✦</div>
+        </div>
+        <div class="loading-card hidden" id="loading-card" role="status">
+          <span class="loader" aria-hidden="true"></span>
+          <span>Finding the right words…</span>
+        </div>
+        <div class="error-card hidden" id="error-card" role="alert"></div>
+        <article class="result-card hidden" id="result-card"></article>
+      </section>
+      </section>
+
+      <section class="app-panel hidden" id="panel-games" role="tabpanel" aria-labelledby="tab-games" hidden>
+      <section class="games-section" id="games">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE PRACTICE</div>
+            <h2>Pick a game. Get <span>word-wise.</span></h2>
+          </div>
+          <p>Four bite-sized ways to learn.<br>Play whichever one you like.</p>
+        </div>
+
+        <div class="game-hub">
+          <div class="game-tabs" role="tablist" aria-label="Choose a word game">
+            <button class="game-tab active" id="tab-true-false" type="button" role="tab" aria-selected="true" aria-controls="game-board" data-game="true-false">
+              <span class="tab-icon" aria-hidden="true">✓?</span>
+              <span class="tab-copy"><strong>True or false</strong><small>15 questions</small></span>
+            </button>
+            <button class="game-tab" id="tab-shapes" type="button" role="tab" aria-selected="false" aria-controls="game-board" data-game="shapes" tabindex="-1">
+              <span class="tab-icon shape-tab-icon" aria-hidden="true">◇</span>
+              <span class="tab-copy"><strong>Shape ID</strong><small>12 questions</small></span>
+            </button>
+            <button class="game-tab" id="tab-parts" type="button" role="tab" aria-selected="false" aria-controls="game-board" data-game="parts" tabindex="-1">
+              <span class="tab-icon parts-tab-icon" aria-hidden="true">Aa</span>
+              <span class="tab-copy"><strong>Word types</strong><small>10 questions</small></span>
+            </button>
+            <button class="game-tab" id="tab-synonyms" type="button" role="tab" aria-selected="false" aria-controls="game-board" data-game="synonyms" tabindex="-1">
+              <span class="tab-icon synonym-tab-icon" aria-hidden="true">↔</span>
+              <span class="tab-copy"><strong>Synonyms</strong><small>20 questions</small></span>
+            </button>
+          </div>
+          <article class="game-board" id="game-board" role="tabpanel" aria-labelledby="tab-true-false">
+            <div class="game-board-heading">
+              <div>
+                <div class="game-label" id="game-category">GAME 01 · QUICK THINK</div>
+                <h3 id="game-title">True or false?</h3>
+                <p id="game-description">Read the definition and decide if it matches the word.</p>
+              </div>
+              <button class="shuffle-button" id="shuffle-questions" type="button"><span aria-hidden="true">⤨</span> Shuffle questions</button>
+            </div>
+            <div class="game-progress-row">
+              <div class="game-progress-track" aria-hidden="true"><span id="game-progress-fill"></span></div>
+              <div class="quiz-progress"><span id="game-round">QUESTION 1 / 15</span><span id="game-score">0 correct</span></div>
+            </div>
+            <div class="game-question" id="game-question"></div>
+            <div class="game-options" id="game-options"></div>
+            <div class="game-feedback-row">
+              <p class="quiz-feedback" id="game-feedback" aria-live="polite"></p>
+              <button class="next-button hidden" id="game-next" type="button">Next question <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      </section>
+
+      <section class="app-panel hidden" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" hidden>
+      <section class="settings-section" id="settings">
+        <div class="settings-card">
+          <div class="settings-icon" aria-hidden="true">⚙</div>
+          <div class="settings-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> MAKE IT YOURS</div>
+            <h2>App settings</h2>
+            <p>Choose whether Wordwell plays gentle sound effects when you answer a game question.</p>
+            <p class="settings-status" id="settings-status" aria-live="polite">Sound effects are off.</p>
+          </div>
+          <label class="sound-setting">
+            <span class="sound-setting-copy"><strong>Game sounds</strong><small>Answer and round feedback</small></span>
+            <input id="sound-toggle" type="checkbox" role="switch" aria-label="Game sound effects">
+            <span class="switch-track" aria-hidden="true"><span></span></span>
+          </label>
+        </div>
+      </section>
+      </section>
+
+      <section class="app-panel hidden" id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
+      <section class="publisher-section" id="about">
+        <div class="publisher-card">
+          <div class="publisher-avatar" aria-hidden="true">AF</div>
+          <div class="publisher-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE PERSON BEHIND WORDWELL</div>
+            <h2>Made with purpose.</h2>
+            <p class="publisher-intro">Meet the publisher who brought this English-learning experience to life.</p>
+            <dl class="publisher-details">
+              <div><dt>Name</dt><dd>Adegbite Fifehansimi</dd></div>
+              <div><dt>Sex</dt><dd>Male</dd></div>
+            </dl>
+            <blockquote class="publisher-note">“I thank GOD for the successful creation of this app and my family.”</blockquote>
+          </div>
+          <div class="publisher-decoration" aria-hidden="true">✳</div>
+        </div>
+      </section>
+
+      <section class="goal-section" id="app-goal">
+        <div class="goal-card">
+          <div class="goal-mark" aria-hidden="true">✦</div>
+          <div class="goal-copy">
+            <div class="goal-label">APP GOAL</div>
+            <h2>Learn English with confidence.</h2>
+            <p>Help determined people who want to improve their English become proficient.</p>
+          </div>
+          <span class="goal-decoration" aria-hidden="true">Aa</span>
+        </div>
+      </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#home" data-open-panel="home"><span class="brand-mark" aria-hidden="true">W</span><span>wordwell<span class="brand-dot">.</span></span></a>
+      <span>Helping curious minds grow, one word at a time.</span>
+      <a href="#home" data-open-panel="home">Back to top ↑</a>
+    </footer>
+    <dialog class="install-dialog" id="install-dialog" aria-labelledby="install-dialog-title">
+      <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close install instructions">×</button></form>
+      <div class="install-dialog-mark" aria-hidden="true">W</div>
+      <div class="eyebrow"><span class="eyebrow-line"></span> TAKE WORDWELL WITH YOU</div>
+      <h2 id="install-dialog-title">Install Wordwell</h2>
+      <p class="install-dialog-intro">Wordwell installs as its own app window on supported devices. Connect with Wi-Fi or mobile data to install and look up new words.</p>
+      <div class="install-instructions" id="install-instructions">
+        <p><strong>Android:</strong> Open your browser menu and choose <em>Install app</em> or <em>Add to Home screen</em>.</p>
+        <p><strong>Windows / Mac / Linux:</strong> Use the install option in your browser’s address bar or menu.</p>
+        <p><strong>iPhone / iPad:</strong> In Safari, tap <em>Share</em>, then <em>Add to Home Screen</em>.</p>
+      </div>
+      <p class="install-requirement" id="install-requirement">Installation needs the app to be hosted on a secure HTTPS website. Once installed, the app shell and games can open offline; new dictionary lookups need internet.</p>
+      <form method="dialog"><button class="install-done" type="submit">Got it</button></form>
+    </dialog>
+  </body>
+</html>
